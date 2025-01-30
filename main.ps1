@@ -1,0 +1,1 @@
+jq 'keys' asdf.json
